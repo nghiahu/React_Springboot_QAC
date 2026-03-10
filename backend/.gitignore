@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# IDE files
+.idea/
+
+# Build outputs
+build/
+bin/
+
+# Gradle
+.gradle/
+
+# OS files
+.DS_Store
+Thumbs.db
